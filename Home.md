@@ -155,18 +155,15 @@ geant4 실행파일은 `lamps.mc.g4sim`이며 input은 `geant4 매크로`, `파�
 #### Task
 * LAMPS-HighEnergy 프로젝트에서 사용하고 있는 `task` 목록은 아래와 같다.
   1. [KBDriftElectronTask](http://nuclear.korea.ac.kr/~lamps/kebi/classLHDriftElectronTask.html)
-    : [KBMCStep](http://nuclear.korea.ac.kr/~lamps/kebi/classKBMCStep.html)
-    -> [KBPad](http://nuclear.korea.ac.kr/~lamps/kebi/classKBPad.html)
+    : KBMCStep -> KBPad
   1. [KBElectronicsTask](http://nuclear.korea.ac.kr/~lamps/kebi/classLHElectronicsTask.html)
+    : KBPad 업데이트
   1. [KBPSATask](http://nuclear.korea.ac.kr/~lamps/kebi/classKBPSATask.html)
-    : [KBPad](http://nuclear.korea.ac.kr/~lamps/kebi/classKBPad.html)
-     -> [KBHit](http://nuclear.korea.ac.kr/~lamps/kebi/classKBHit.html)
+    : KBPad -> KBHit
   1. [LHTrackFindingTask](http://nuclear.korea.ac.kr/~lamps/kebi/classLHTrackFindingTask.html)
-    : [KBHit](http://nuclear.korea.ac.kr/~lamps/kebi/classKBHit.html)
-    -> [KBHelixTrack](http://nuclear.korea.ac.kr/~lamps/kebi/classKBHelixTrack.html)
+    : KBHit -> KBHelixTrack
   1. [LHVertexFindingTask](http://nuclear.korea.ac.kr/~lamps/kebi/classLHVertexFindingTask.html)
-    : [KBHelixTrack](http://nuclear.korea.ac.kr/~lamps/kebi/classKBHelixTrack.html)
-    -> [KBVertex](http://nuclear.korea.ac.kr/~lamps/kebi/classKBVertex.html)
+    : KBHelixTrack -> KBVertex
 
 모든 런은 고유 `run-hashtag`가 붙고 로그 파일 `$KEBIPATH/data/kbrun.log`에 시작과 끝 기록을 남긴다.
 
